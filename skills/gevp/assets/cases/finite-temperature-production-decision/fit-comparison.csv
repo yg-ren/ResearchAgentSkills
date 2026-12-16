@@ -1,0 +1,7 @@
+basis,model,allowed_tmax,selected_fit,m,m_err,dm,dm_err,A,A_err,chi2_dof,model_avg_m,model_avg_total_err,status
+manual5,ordinary_2exp,30,2exp_tmin5_tmax30,0.0691704,0.000131876,0.402896,0.010912,0.00398517,0.000355297,0.547,0.0691730,0.000178765,production
+drop_0_5_6,ordinary_2exp,30,2exp_tmin7_tmax28,0.0685686,0.000130880,0.469397,0.00820931,0.0079561,0.000402902,0.478,0.0685230,0.000227491,operator_basis_systematic
+drop_0_5_6,periodic_2exp_T128,25,periodic_2exp_tmin7_tmax25,0.0690492,0.000156579,0.493233,0.0144674,0.0066979,0.000614044,0.430,0.0690226,0.000186959,short_window_control
+drop_0_5_6,periodic_2exp_T128,28,periodic_2exp_tmin7_tmax28,0.0690357,0.000125733,0.491299,0.0085622,0.00678467,0.000353553,0.373,0.0690265,0.000141624,stable_periodic_control
+drop_0_5_6,periodic_2exp_T128,30,periodic_2exp_tmin7_tmax28,0.0690357,0.000125732,0.491299,0.00856232,0.00678467,0.000353552,0.373,0.0689927,0.000140096,retained_periodic_result
+drop_0_5_6,periodic_2exp_T128,40,periodic_2exp_tmin14_tmax36,0.0686737,0.000147707,0.257719,0.0409823,0.0131589,0.00148132,0.469,0.0679433,0.00521149,rejected_late_time_stress_test

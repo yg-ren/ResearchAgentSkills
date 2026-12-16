@@ -1,0 +1,35 @@
+<FitFiniteVolumeSpectrum>
+  <EcmData>@ECM_DATA@</EcmData>
+  <Amplitudes>@AMPLITUDES@</Amplitudes>
+  <Params>@PARAMS@</Params>
+  <Hadrons>@HADRONS@</Hadrons>
+  <Splines>@SPLINES@</Splines>
+  <NonInt>@NONINT@</NonInt>
+  <FitSpectrumOptions>
+    <ecm_min>0.06</ecm_min>
+    <ecm_max>0.13</ecm_max>
+    <ecm_ranges>
+      <elem>0.06 0.13</elem>
+    </ecm_ranges>
+    <n_subdivs>100</n_subdivs>
+    <effort>2</effort>
+    <post_width>1.e-5</post_width>
+    <target_avg_chisq_per_level>3.5</target_avg_chisq_per_level>
+    <max_sigma_per_level>3.0</max_sigma_per_level>
+    <deeply_bound_state_search>false</deeply_bound_state_search>
+    <search_only_near_levels>false</search_only_near_levels>
+    <search_using_eigenvalues>true</search_using_eigenvalues>
+    <short_spectrum_report>false</short_spectrum_report>
+    <flavour_matching>false</flavour_matching>
+    <auto_generate_ImiM>true</auto_generate_ImiM>
+    <verbosity>3</verbosity>
+    <verbose>false</verbose>
+    <minuit_type>MnMigrad</minuit_type>
+    <minuit_strategy>2</minuit_strategy>
+    <set_minuit_precision>false</set_minuit_precision>
+    <minuit_precision>1.0e-12</minuit_precision>
+    <minos>false</minos>
+    <chisq_evals_filename>SD.chisqs.xml</chisq_evals_filename>
+    <output_filename>SD.out.xml</output_filename>
+  </FitSpectrumOptions>
+</FitFiniteVolumeSpectrum>

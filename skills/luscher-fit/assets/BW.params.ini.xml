@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<Params>
+<PartialWaveParams>
+
+    <elem>
+        <twoJ>2</twoJ>
+        <P>-1</P>
+        <params>
+
+            <!-- pi pi  : pi pi  -->
+
+        <elem>
+          <name>m</name>
+          <value>0.150</value>
+          <error>0.01</error>
+          <fixed>false</fixed>
+        </elem>
+
+     <elem>
+          <name>g</name>
+          <value>5.7</value>
+          <error>0.1</error>
+          <fixed>false</fixed>
+         </elem>
+
+        </params>
+
+    </elem>
+
+
+</PartialWaveParams>
+
+</Params>

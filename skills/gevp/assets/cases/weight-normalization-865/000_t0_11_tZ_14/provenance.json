@@ -1,0 +1,66 @@
+{
+  "ensemble": "865 pion",
+  "irrep": "000_A1mM",
+  "operators": 7,
+  "state": 0,
+  "t0": 11,
+  "tZ": 14,
+  "Lt_fit": 31,
+  "lesson": "User-selected W0030,B01/R01 preference example; useful middle interval with substantial late higher-mode limitations.",
+  "source_basis": "$HOME/dbs/865/pion/fits/000_A1mM/manual",
+  "native_directory": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/ord0_t011_tZ14",
+  "raw_time_range": [
+    0,
+    31
+  ],
+  "display_time_range": [
+    5,
+    31
+  ],
+  "display_y_range": [
+    -0.5,
+    1.2
+  ],
+  "selected_C": 0.990694,
+  "selected_C_error": 0.00939933,
+  "internal_selected_energy": 0.028179,
+  "files": {
+    "normalized.dat": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/selected_projection.dat",
+      "sha256": "70883c2b2f3ad35984ab5ab9ec7c8b50db3249c61ae695bb33bb108dcdade2bd"
+    },
+    "orthog.dat": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/ord0_t011_tZ14/orthog.dat",
+      "sha256": "872e75a52dccffceb6580e30aa9d6d050dfbf5cfe0ee9bfd4d1c290415e0c534"
+    },
+    "weights.dat": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/ord0_t011_tZ14/weights.dat",
+      "sha256": "aa8147310a111937c0610f1a0a345d295c176e3e87074c0ac11bf989cd6ae6c8"
+    },
+    "C.vars": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/ord0_t011_tZ14/C.vars",
+      "sha256": "fa6a43c92b65671c891ed6858b66b963cbc79c9c68d2028faae3e0e11e8f6430"
+    },
+    "orthog.list": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/orthog.list",
+      "sha256": "d1c8d7e99d684c02db98e8eab975a06d977494418ca75097c2d71e2cb0f24ba1"
+    },
+    "weights.xml": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights.pion.000.xml",
+      "sha256": "ad3e06f1b48cbbd5276b0b143a95db3a4998bb682641cd0d0b3af2ee528ed795"
+    },
+    "normalization.png": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/weights/selected_projection.png",
+      "sha256": "8ae5002e91325a7a573aa1af014c69a892d01b5bf7353fc1141f8757217848bd"
+    },
+    "twopt.ini.xml": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/manual/twopt.ini.xml",
+      "sha256": "9d1d809254622f48881da807c1df03df1bea39e95f35204df51b6283d25986cf"
+    },
+    "decision.txt": {
+      "source": "$HOME/dbs/865/pion/fits/000_A1mM/fit_history/weights_final_W0030_20261002/DECISION.txt",
+      "sha256": "c389dcb4bf55c5477e01def3ad3ea66af143b205d9abcc8f85e59f12e4f8d35e"
+    }
+  },
+  "warning": "Evidence snapshot, not a standalone refit: XML paths resolve in the original basis and rawEDB/vectors are not bundled. normalized.dat includes every time and curve; its error is approximate marginal quadrature."
+}

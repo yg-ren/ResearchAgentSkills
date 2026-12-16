@@ -1,0 +1,4 @@
+subset_id,tmax25_mass,tmax25_error,tmax30_mass,tmax30_error,combined_pull,decision
+drop_0_2,0.0693785,0.000140292,0.0689989,0.000150065,1.85,reject_window_sensitive
+drop_0_6,0.0692738,0.000137960,0.0692805,0.000118310,0.04,reject_gevp_cusp
+manual5,0.0692598,0.000145649,0.0691704,0.000131876,0.46,retain

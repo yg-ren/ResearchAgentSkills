@@ -1,0 +1,3 @@
+interface:
+  display_name: "Luscher Fit"
+  short_description: "Native Luscher BW/K-matrix fits and noninteracting levels"

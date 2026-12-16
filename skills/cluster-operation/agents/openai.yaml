@@ -1,0 +1,4 @@
+interface:
+  display_name: "JLab Cluster Operation"
+  short_description: "Operate JLab Slurm and diagnose Redstar runs"
+  default_prompt: "Use $cluster-operation to inspect my JLab cluster jobs and diagnose their failures."

@@ -1,0 +1,234 @@
+<?xml version="1.0"?>
+<ProjectedOpWeights>
+
+  <version>3</version>
+
+  <ProjectedOps>
+    <elem>
+      <Key>
+        <name>pion_proj0_p210_H0C4nm0A2</name> 
+        <mom_type>2 1 0</mom_type>
+	<annotation>pwd= /path/to/workspace/dbs/865/pion/fits/012_nm0A2M/manual</annotation>
+	<annotation>t0=11, tz=16, state=0</annotation>
+      </Key>
+      <Val>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_a1xD0_J0__J1_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0339668</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_a1xD0_J0__J1_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.00362082</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoMinusxD1_J1__J1_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.133152</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoMinusxD1_J1__J1_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.0820506</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoMinusxD1_J1__J2_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0370971</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoMinusxD1_J1__J2_H2C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0286517</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoPlusxD1_J1__J1_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.0620161</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoPlusxD1_J1__J1_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0214184</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoPlusxD1_J1__J2_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.00924727</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>a_rhoPlusxD1_J1__J2_H2C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.000200108</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b0xD1_J1__J1_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.00477168</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD1_J1__J0_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.187442</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD1_J1__J1_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.025472</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD1_J1__J2_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0359765</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD1_J1__J2_H1C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.015601</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD1_J1__J2_H2C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.00692245</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionMinusxD0_J0__J0_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0843151</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionPlusxD0_J0__J0_H0C4nm0A2</name>
+                <mom_type>2 1 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.072452</Val>
+        </elem>
+      </Val>
+    </elem>
+  </ProjectedOps>
+</ProjectedOpWeights>

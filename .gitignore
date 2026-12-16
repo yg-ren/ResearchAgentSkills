@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.o
+/skills/gevp/scripts/config_matrix_diagnostics/config_matrix_diagnostics
+/skills/gevp/scripts/config_matrix_diagnostics/operator_subset_diagnostics
+/skills/luscher-fit/scripts/plot/fit_amp/
+/skills/luscher-fit/scripts/plot/fit_out/
+*.jack
+*.edb
+*.out.xml
+*.chisqs.xml
+*.log
+
+/demo/

@@ -1,0 +1,22 @@
+<PlotControl>
+  <fit_minimum_filename>SD.out.xml</fit_minimum_filename>
+  <plot>plot_elastic</plot>
+  <nbins>4000</nbins>
+  <twoJ>0</twoJ>
+  <P>1</P>
+  <Ecm_min>0.061</Ecm_min>
+  <Ecm_max>0.12</Ecm_max>
+  <npts>300</npts>
+  <degrees_flag>1</degrees_flag>
+  <Channels>
+    <elem>
+      <hadron1>pi</hadron1>
+      <hadron2>pi</hadron2>
+      <twoS>0</twoS>
+      <ell>0</ell>
+      <twoJ>0</twoJ>
+    </elem>
+  </Channels>
+  <plot_filename>amp_pipi_SD.Swave.dat</plot_filename>
+  <add_delta>0</add_delta>
+</PlotControl>

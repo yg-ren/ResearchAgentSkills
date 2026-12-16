@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MakeNonInteracting>
+  <channels>
+    <elem>pi:pi/1^P_1</elem>
+    <elem>pi:pi/1^F_3</elem>
+  </channels>
+  <xi>3.5</xi>
+  <Ls>20 21 22 23 24 25 26 27 28</Ls>
+  <ecm_max>0.30</ecm_max>
+  <irreps>
+    <elem>000_T1m</elem>
+    <elem>100_A1</elem>
+    <elem>110_A1</elem>
+    <elem>111_A1</elem>
+    <elem>200_A1</elem>
+    <elem>100_E2</elem>
+    <elem>110_B1</elem>
+    <elem>110_B2</elem>
+    <elem>111_E2</elem>
+    <elem>200_E2</elem>
+  </irreps>
+</MakeNonInteracting>

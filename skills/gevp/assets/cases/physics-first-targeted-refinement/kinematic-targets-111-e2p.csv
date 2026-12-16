@@ -1,0 +1,4 @@
+state,ordered_label,t0,lab_energy,lab_error,cm_energy,cm_error_linearized,lower_threshold,upper_threshold,classification
+0,ord0,12,0.198354,0.000573759,0.148354221,0.000767133,0.13812,0.19396,target
+1,ord1,12,0.233625,0.000467210,0.192990431,0.000565582,0.13812,0.19396,target_near_upper_threshold
+2,ord2,12,0.282176,0.00272592,0.249575561,0.00308199,0.13812,0.19396,diagnostic_outside_window

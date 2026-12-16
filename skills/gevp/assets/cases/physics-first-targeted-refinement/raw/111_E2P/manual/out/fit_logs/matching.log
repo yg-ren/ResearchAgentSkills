@@ -1,0 +1,352 @@
+=======================================================================================
+===== MATCHING LEVELS ACROSS t0 =====
+
+t0_ref = 10 -- user specified
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=4
+*****************************************************************
+*** t0 = 8 successful fit, with recon_chisq = 251.543
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  0 : 0.19764 -> 0.19848
+unord  1 -> ord  1 : 0.23260 -> 0.23239
+unord  2 -> ord  2 : 0.27223 -> 0.26722
+unord  3 -> ord  3 : 0.27586 -> 0.24771
+unord  4 -> ord  4 : 0.29558 -> 0.29721
+unord  5 -> ord  5 : 0.31250 -> 0.29118
+unord  6 -> ord  6 : 0.30989 -> 0.31032
+unord  7 -> ord  7 : 0.33409 -> 0.33452
+unord  8 -> ord 10 : 0.33840 -> 0.35048
+unord  9 -> ord 11 : 0.32556 -> 0.36161
+unord 10 -> ord 12 : 0.37226 -> 0.40548
+unord 11 -> ord  9 : 0.32418 -> 0.33788
+unord 12 -> ord  8 : 0.35121 -> 0.36864
+unord 13 -> ord 14 : 0.39721 -> 0.34309
+unord 14 -> ord 13 : 0.52204 -> 9.99999
+unord 15 -> ord 15 : 0.41550 -> 9.99999
+unord 16 -> ord 16 : 0.56298 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 0.56075 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=6
+*****************************************************************
+*** t0 = 9 successful fit, with recon_chisq = 325.18
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  0 : 0.19815 -> 0.19848
+unord  1 -> ord  1 : 0.23325 -> 0.23239
+unord  2 -> ord  2 : 0.27206 -> 0.26722
+unord  3 -> ord  3 : 0.27596 -> 0.24771
+unord  4 -> ord  4 : 0.29626 -> 0.29721
+unord  5 -> ord  5 : 0.31238 -> 0.29118
+unord  6 -> ord  6 : 0.31015 -> 0.31032
+unord  7 -> ord  7 : 0.34138 -> 0.33452
+unord  8 -> ord  9 : 0.33897 -> 0.33788
+unord  9 -> ord 11 : 0.31810 -> 0.36161
+unord 10 -> ord  8 : 0.36401 -> 0.36864
+unord 11 -> ord 10 : 0.31475 -> 0.35048
+unord 12 -> ord 12 : 0.35430 -> 0.40548
+unord 13 -> ord 14 : 0.38233 -> 0.34309
+unord 14 -> ord 13 : 9.99999 -> 9.99999
+unord 15 -> ord 15 : 9.99999 -> 9.99999
+unord 16 -> ord 16 : 9.99999 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=4
+*****************************************************************
+*** t0 = 10 successful fit, with recon_chisq = 233.736
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  0 : 0.19848 -> 0.19848
+unord  1 -> ord  1 : 0.23239 -> 0.23239
+unord  2 -> ord  2 : 0.26722 -> 0.26722
+unord  3 -> ord  3 : 0.24771 -> 0.24771
+unord  4 -> ord  4 : 0.29721 -> 0.29721
+unord  5 -> ord  5 : 0.29118 -> 0.29118
+unord  6 -> ord  6 : 0.31032 -> 0.31032
+unord  7 -> ord  7 : 0.33452 -> 0.33452
+unord  8 -> ord  8 : 0.36864 -> 0.36864
+unord  9 -> ord  9 : 0.33788 -> 0.33788
+unord 10 -> ord 10 : 0.35048 -> 0.35048
+unord 11 -> ord 11 : 0.36161 -> 0.36161
+unord 12 -> ord 12 : 0.40548 -> 0.40548
+unord 13 -> ord 13 : 9.99999 -> 9.99999
+unord 14 -> ord 14 : 0.34309 -> 0.34309
+unord 15 -> ord 15 : 9.99999 -> 9.99999
+unord 16 -> ord 16 : 0.51868 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=2
+*****************************************************************
+*** t0 = 11 successful fit, with recon_chisq = 164.308
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  0 : 0.19679 -> 0.19848
+unord  1 -> ord  1 : 0.23242 -> 0.23239
+unord  2 -> ord  2 : 0.28299 -> 0.26722
+unord  3 -> ord  3 : 0.28327 -> 0.24771
+unord  4 -> ord  4 : 0.29850 -> 0.29721
+unord  5 -> ord 13 : 9.99999 -> 9.99999
+unord  6 -> ord  5 : 0.30989 -> 0.29118
+unord  7 -> ord  6 : 0.31168 -> 0.31032
+unord  8 -> ord  7 : 0.35013 -> 0.33452
+unord  9 -> ord  8 : 0.34967 -> 0.36864
+unord 10 -> ord 11 : 0.26823 -> 0.36161
+unord 11 -> ord  9 : 0.36176 -> 0.33788
+unord 12 -> ord 10 : 0.35887 -> 0.35048
+unord 13 -> ord 12 : 0.41591 -> 0.40548
+unord 14 -> ord 14 : 0.48217 -> 0.34309
+unord 15 -> ord 15 : 9.99999 -> 9.99999
+unord 16 -> ord 16 : 0.52236 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=2
+*****************************************************************
+*** t0 = 12 successful fit, with recon_chisq = 186.741
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  0 : 0.19835 -> 0.19848
+unord  1 -> ord 13 : 9.99999 -> 9.99999
+unord  2 -> ord  1 : 0.23363 -> 0.23239
+unord  3 -> ord  2 : 0.28218 -> 0.26722
+unord  4 -> ord  3 : 0.25443 -> 0.24771
+unord  5 -> ord  4 : 0.29839 -> 0.29721
+unord  6 -> ord 14 : 9.99999 -> 0.34309
+unord  7 -> ord  6 : 0.31128 -> 0.31032
+unord  8 -> ord  5 : 0.31124 -> 0.29118
+unord  9 -> ord  9 : 0.34068 -> 0.33788
+unord 10 -> ord  7 : 0.34003 -> 0.33452
+unord 11 -> ord 11 : 0.35358 -> 0.36161
+unord 12 -> ord 10 : 0.36139 -> 0.35048
+unord 13 -> ord 12 : 0.35385 -> 0.40548
+unord 14 -> ord  8 : 0.40768 -> 0.36864
+unord 15 -> ord 15 : 9.99999 -> 9.99999
+unord 16 -> ord 16 : 9.99999 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=3
+*****************************************************************
+*** t0 = 13 successful fit, with recon_chisq = 222.724
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  7 : 9.99999 -> 0.33452
+unord  1 -> ord  0 : 0.19796 -> 0.19848
+unord  2 -> ord  1 : 0.23390 -> 0.23239
+unord  3 -> ord  2 : 0.28169 -> 0.26722
+unord  4 -> ord  3 : 0.23392 -> 0.24771
+unord  5 -> ord  4 : 0.29826 -> 0.29721
+unord  6 -> ord  6 : 0.30969 -> 0.31032
+unord  7 -> ord  5 : 0.31165 -> 0.29118
+unord  8 -> ord  8 : 9.99999 -> 0.36864
+unord  9 -> ord  9 : 9.99999 -> 0.33788
+unord 10 -> ord 16 : 0.36745 -> 0.51868
+unord 11 -> ord 11 : 9.99999 -> 0.36161
+unord 12 -> ord 10 : 0.36544 -> 0.35048
+unord 13 -> ord 12 : 0.35888 -> 0.40548
+unord 14 -> ord 13 : 9.99999 -> 9.99999
+unord 15 -> ord 14 : 9.99999 -> 0.34309
+unord 16 -> ord 15 : 9.99999 -> 9.99999
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 14 successful fit, with recon_chisq = 514.718
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord 10 : 9.99999 -> 0.35048
+unord  1 -> ord 12 : 9.99999 -> 0.40548
+unord  2 -> ord  0 : 0.19737 -> 0.19848
+unord  3 -> ord 13 : 9.99999 -> 9.99999
+unord  4 -> ord  1 : 0.23363 -> 0.23239
+unord  5 -> ord  2 : 0.28446 -> 0.26722
+unord  6 -> ord  3 : 0.27249 -> 0.24771
+unord  7 -> ord  4 : 0.29836 -> 0.29721
+unord  8 -> ord  6 : 0.30790 -> 0.31032
+unord  9 -> ord  5 : 0.31127 -> 0.29118
+unord 10 -> ord 14 : 9.99999 -> 0.34309
+unord 11 -> ord  7 : 0.34570 -> 0.33452
+unord 12 -> ord 15 : 9.99999 -> 9.99999
+unord 13 -> ord  9 : 0.33834 -> 0.33788
+unord 14 -> ord  8 : 0.36197 -> 0.36864
+unord 15 -> ord 11 : 0.36930 -> 0.36161
+unord 16 -> ord 16 : 9.99999 -> 0.51868
+unord 17 -> ord 17 : 9.99999 -> 9.99999
+unord 18 -> ord 18 : 9.99999 -> 9.99999
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Smallest square matrix size =23
+Selected time displacement for vectors is dt=8
+*****************************************************************
+*** t0 = 15 successful fit, with recon_chisq = 190.02
+
+matching 23 found levels to 23 reference levels
+
+unord  0 -> ord  7 : 9.99999 -> 0.33452
+unord  1 -> ord 10 : 9.99999 -> 0.35048
+unord  2 -> ord 12 : 9.99999 -> 0.40548
+unord  3 -> ord  0 : 0.19853 -> 0.19848
+unord  4 -> ord  1 : 0.23342 -> 0.23239
+unord  5 -> ord  2 : 0.28457 -> 0.26722
+unord  6 -> ord  3 : 0.26604 -> 0.24771
+unord  7 -> ord  4 : 0.29660 -> 0.29721
+unord  8 -> ord  6 : 0.30995 -> 0.31032
+unord  9 -> ord  5 : 0.31107 -> 0.29118
+unord 10 -> ord 13 : 9.99999 -> 9.99999
+unord 11 -> ord 14 : 9.99999 -> 0.34309
+unord 12 -> ord 15 : 9.99999 -> 9.99999
+unord 13 -> ord  9 : 0.34386 -> 0.33788
+unord 14 -> ord 16 : 9.99999 -> 0.51868
+unord 15 -> ord  8 : 0.36994 -> 0.36864
+unord 16 -> ord 17 : 9.99999 -> 9.99999
+unord 17 -> ord 18 : 9.99999 -> 9.99999
+unord 18 -> ord 11 : 0.10237 -> 0.36161
+unord 19 -> ord 19 : 9.99999 -> 9.99999
+unord 20 -> ord 20 : 9.99999 -> 9.99999
+unord 21 -> ord 21 : 9.99999 -> 9.99999
+unord 22 -> ord 22 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+===== END MATCHING LEVELS ACROSS t0 =====
+=======================================================================================
+

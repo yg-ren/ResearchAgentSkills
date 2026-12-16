@@ -1,0 +1,5 @@
+basis,t,nonpositive_samples,total_samples,relative_error_pct,first_nonpositive_t
+old25,18,65,553,3.77,18
+final23,18,0,553,0.540153,23
+old25,23,195,553,9.47,18
+final23,23,62,553,3.57227,23

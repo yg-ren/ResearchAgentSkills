@@ -1,0 +1,8 @@
+metric,basis_or_comparison,state,t0_or_range,value,n_common_or_note
+selected_mass_span,old25,0,8:15,0.002324,max_minus_min
+selected_mass_span,final23,0,8:15,0.001744,max_minus_min
+selected_mass_span,old25,1,8:15,0.002166,max_minus_min
+selected_mass_span,final23,1,8:15,0.001508,max_minus_min
+abs_z_cosine_to_t0_ref_min,final23,0,8:15,0.999643521,minimum_uses_11_resolved_components
+abs_shared_z_cosine,old25_vs_final23,0,12,0.999954,shared_resolved_coordinates
+abs_shared_z_cosine,old25_vs_final23,1,12,0.999879,shared_resolved_coordinates

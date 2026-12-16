@@ -1,0 +1,102 @@
+<?xml version="1.0"?>
+<ProjectedOpWeights>
+
+  <version>3</version>
+
+  <ProjectedOps>
+    <elem>
+      <Key>
+        <name>pion_proj0_p000_A1</name> 
+        <mom_type>0 0 0</mom_type>
+	<annotation>pwd= /path/to/workspace/dbs/865/pion/fits/000_A1mM/manual</annotation>
+	<annotation>t0=11, tz=14, state=0</annotation>
+      </Key>
+      <Val>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD3_J130_J1__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0532763</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_b1xD3_J132_J3__J4_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0225496</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionMinusxD0_J0__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.122719</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionMinusxD2_J0__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>0.0914443</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionPlusxD0_J0__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.083918</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_pionPlusxD2_J0__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0315083</Val>
+        </elem>
+        <elem>
+          <Key>
+            <Operators>
+              <elem>
+                <name>pion_rhoPlusxD2_J1__J0_A1</name>
+                <mom_type>0 0 0</mom_type>
+              </elem>
+            </Operators>
+            <CGs/>
+          </Key>
+           <Val>-0.0445992</Val>
+        </elem>
+      </Val>
+    </elem>
+  </ProjectedOps>
+</ProjectedOpWeights>

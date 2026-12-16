@@ -1,0 +1,48 @@
+FINAL 865 pion optimized operator weights, user-selected 2026-10-02
+
+Irrep 000_A1mM; state 0; 7 operators; t0=11; tZ=14; Lt_fit=31.
+Selected plot: W0030, basis B01, run R01. The user explicitly selected this
+plot as the 000 irrep weight. This supersedes the earlier weight at t0=10.
+Existing native extraction: get_weights 1 11 11 31; no new fit was needed.
+Normalization C=0.990694 +/-0.00939933 (selected-fit ensemble error).
+Normalization fit: const_plus_exp_tmin5_tmax27; chi-square/dof about0.85.
+Normalization model average retained: C=0.992997 +/-0.0102861.
+Mass used internally from v.dat:0.0281790, native selected principal fit
+2exp_tmin5_tmax27. The principal search retains tmin=5,tmax=31 and model
+averaging. Its model-averaged mass is0.0283417 +/-0.000243005 total.
+
+The ground normalization is near1.009 over10..20, compatible with1, and
+most cross-projections are small in that interval. High-state projections
+become poorly determined after roughly23; this is a ground-state weight,
+not a claim that every higher mode has clean late-time orthogonality.
+Rationale and comparisons: ../fit_history/weights_reselection_20261002/.
+
+Export: weights.pion.000.xml
+Projected operator: pion_proj0_p000_A1
+Canonical mom_type: 0 0 0; fitted matrix direction: 0 0 0.
+All 7 coefficients exactly equal the real coefficients in weights.dat; imaginary parts are zero.
+Operator names match the shared dictionary exactly, removing only the __MOM key suffix.
+XML mom_type is canonical absolute descending order, matching the existing 840 interface; source XML mom_class may use a different ordering.
+
+Native extraction retains constant and constant-plus-exponential model searches and model averaging.
+The current executable uses the selected C for normalization; its separate model average is retained in the native log/C.vars. No spectra were refitted or changed.
+Fixed coefficients are ensemble-mean optimized weights, not per-jackknife weight ensembles.
+Normalized projected correlator: exp(m_native*t) w^dagger C_raw(t) w, with asymptotic target 1.
+
+Final plot: weights/selected_projection.pdf and .png, t=5..31,y=-0.5..1.2.
+All seven ord0-to-ordj curves are included. The display axes can clip large
+late error bars; the complete data were checked when selecting this weight.
+The standard plotting utility uses approximate marginal/normalization error combination; these are diagnostic bars, not covariance-exact plateau tests.
+Mean-C(t0) overlaps use rounded saved matrix means and only compare candidate directions; they are not an all-jackknife conditioning test.
+Excited states in the orthogonality scan are diagnostics, not additional accepted pion states.
+
+Native scientific output: weights/ord0_t011_tZ14.
+Final export command, exact-coefficient validation, source hashes and prior
+weight backup: ../fit_history/weights_final_W0030_20261002/.
+Binary: $HOME/software/spectroform/install/twopt_variational/bin/get_weights
+XML exporter: $GEVP_TOOLS/weights/extract_all_v_coeffs_xml_twopt.pl
+
+Scope: this user decision selects the optimized weight. The separately
+accepted spectrum mass fit and dispersion inputs still use t0=10, as
+recorded in FINAL_RESULT.txt and elastic_region_irrep_state_best_t0.txt.
+All existing native fits, scans and protected records remain in place.

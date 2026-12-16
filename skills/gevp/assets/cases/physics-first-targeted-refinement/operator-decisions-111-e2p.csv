@@ -1,0 +1,6 @@
+old_index,operator,action,retained_counterpart_old_index,reason
+3,b_pion_2xD1_J1__J1_H1D3E2__111,retain,,representative_of_b_pion_family
+4,b_pionxD1_J1__J1_H1D3E2__111,drop,3,redundant_family_coordinate
+11,rho_rho_2xD2_J2__J2_H1D3E2__111,drop,16,state_fingerprint_equivalent_retained
+16,rho_rhoxD2_J2__J2_H1D3E2__111,retain,,counterpart_for_old_11
+20,"pion_proj0_H0D2A2__011xxpion_proj0_H0D4A2__100__F3,1_D3E2P,1__111",force_retain,,unique_state1_projected_two_pion_anchor_final_index18

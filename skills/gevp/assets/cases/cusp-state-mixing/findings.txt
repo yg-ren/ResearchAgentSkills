@@ -1,0 +1,28 @@
+Focused configuration/GEVP findings
+times=[16, 17]
+
+level-0 negative pc.jack samples at t=16: [120]
+level-0 negative pc.jack samples at t=17: [3, 120, 230]
+
+Highest configuration pseudo-value element z-scores:
+  t=17 cfg=120 zmax=7.755
+  t=16 cfg=120 zmax=7.744
+  t=17 cfg=230 zmax=5.522
+  t=16 cfg=230 zmax=5.029
+  t=16 cfg=454 zmax=4.229
+  t=17 cfg=165 zmax=4.066
+  t=17 cfg=226 zmax=3.932
+  t=16 cfg=459 zmax=3.930
+  t=16 cfg=397 zmax=3.839
+  t=17 cfg=374 zmax=3.836
+
+Dropping an operator reduces the focused negative level-0 count:
+  op0 pion_a0xD3_J131_J0__J0_A1__000: negatives=1/4, min median adjacent overlap=0.992196
+  op2 pion_b1xD1_J1__J0_A1__000: negatives=0/4, min median adjacent overlap=0.999956
+  op4 pion_pion_2xD0_J0__J0_A1__000: negatives=0/4, min median adjacent overlap=0.999596
+  op5 pion_pionxD0_J0__J0_A1__000: negatives=0/4, min median adjacent overlap=0.999925
+  op6 pion_rhoxD2_J1__J0_A1__000: negatives=0/4, min median adjacent overlap=0.994494
+
+Do not delete a configuration from this ranking alone. Confirm candidates in raw Cij and
+repeat the full analysis with controlled exclusions; multiple operator removals improving
+the result indicates a collective near-singular subspace, not automatically one bad operator.

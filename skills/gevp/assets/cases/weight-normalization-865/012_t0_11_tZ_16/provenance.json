@@ -1,0 +1,66 @@
+{
+  "ensemble": "865 pion",
+  "irrep": "012_nm0A2M",
+  "operators": 18,
+  "state": 0,
+  "t0": 11,
+  "tZ": 16,
+  "Lt_fit": 31,
+  "lesson": "Main positive example: quiet full18 cross projections with modest residual diagonal drift.",
+  "source_basis": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual",
+  "native_directory": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/ord0_t011_tZ16",
+  "raw_time_range": [
+    0,
+    31
+  ],
+  "display_time_range": [
+    5,
+    31
+  ],
+  "display_y_range": [
+    -0.5,
+    1.2
+  ],
+  "selected_C": 0.987416,
+  "selected_C_error": 0.00339308,
+  "internal_selected_energy": 0.0889052,
+  "files": {
+    "normalized.dat": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/normalized_orthogonality_scan/data/048_ord0_t011_tZ16.dat",
+      "sha256": "1f61372f45b0957055ee10da14d863eef4c5f514626b81559c395edeb2157705"
+    },
+    "orthog.dat": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/ord0_t011_tZ16/orthog.dat",
+      "sha256": "2c4ed489d1798b27ce0ce8cfd84117612bff4a7b594402bb9405b24f24098144"
+    },
+    "weights.dat": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/ord0_t011_tZ16/weights.dat",
+      "sha256": "45e3d21245c774369e6f2ba013fdb18370aedc9f30e3e6add5d537325b46448e"
+    },
+    "C.vars": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/ord0_t011_tZ16/C.vars",
+      "sha256": "9af99c821209755e08d035b577eb307c282f30bad18cf12941bc8b93f589e105"
+    },
+    "orthog.list": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/orthog.list",
+      "sha256": "70f9f97c68f2e4158fa2507c5bad5c66e43776bc2b8af95a311f5ecaaa638958"
+    },
+    "weights.xml": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights.pion.012.xml",
+      "sha256": "cf53fe84a6e92b3b2736e083e32b1a8908d08e870c039f40a72e6b214d92e402"
+    },
+    "normalization.png": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/weights/selected_projection.png",
+      "sha256": "d770860290810a9187d1dcd1de9ea331afd82d90e71a11d56386f22062789bf9"
+    },
+    "twopt.ini.xml": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/manual/twopt.ini.xml",
+      "sha256": "d6696e3d9fd24c9334f2eeccbe1b2dcd5956a6acde8348916d5c3364cb805169"
+    },
+    "decision.txt": {
+      "source": "$HOME/dbs/865/pion/fits/012_nm0A2M/fit_history/weights_review_20261003/DECISION.txt",
+      "sha256": "aaaf9531549fa2952cb0dd368fbe666acb795a3d8803017fa2e64b46bb674753"
+    }
+  },
+  "warning": "Evidence snapshot, not a standalone refit: XML paths resolve in the original basis and rawEDB/vectors are not bundled. normalized.dat includes every time and curve; its error is approximate marginal quadrature."
+}

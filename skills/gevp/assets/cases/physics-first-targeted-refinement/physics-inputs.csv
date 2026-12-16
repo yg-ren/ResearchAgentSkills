@@ -1,0 +1,9 @@
+quantity,value,unit,note
+m_pi,0.06906,a_t^-1,user_supplied_ensemble_value
+m_K,0.09698,a_t^-1,user_supplied_ensemble_value
+xi,3.444,a_s_over_a_t,user_supplied_anisotropy
+L,24,a_s_sites,ensemble_spatial_extent
+p_unit,0.076016082,a_t^-1,2*pi/(L*xi)
+P_111,0.131663717,a_t^-1,sqrt(3)*p_unit
+lower_threshold,0.13812,a_t^-1,2*m_pi
+upper_threshold,0.19396,a_t^-1,2*m_K

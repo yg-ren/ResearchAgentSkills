@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FindPoles>
+  <fit_minimum_filename>fit_best_minimum.out.xml</fit_minimum_filename>
+  <n_cfgs>4000</n_cfgs>
+  <JPs>
+    <elem>
+      <twoJ>2</twoJ>
+      <P>-1</P>
+      <t_element>
+        <row>
+          <hadron1>pi</hadron1>
+          <hadron2>pi</hadron2>
+          <twoS>0</twoS>
+          <ell>1</ell>
+          <twoJ>2</twoJ>
+        </row>
+        <col>
+          <hadron1>pi</hadron1>
+          <hadron2>pi</hadron2>
+          <twoS>0</twoS>
+          <ell>1</ell>
+          <twoJ>2</twoJ>
+        </col>
+      </t_element>
+      <E_min>0.14</E_min>
+      <E_max>0.2</E_max>
+      <max_width>0.2</max_width>
+    </elem>
+  </JPs>
+  <output_xml_filename>poles_out_name.out.xml</output_xml_filename>
+  <output_dat_filename>poles_out_name.out.dat</output_dat_filename>
+  <output_line_data_filename>poles_out_name.line.out.dat</output_line_data_filename>
+</FindPoles>

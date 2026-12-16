@@ -1,0 +1,113 @@
+<twopt>
+
+<corrs>
+    <dbInputType>redstarClass</dbInputType>
+    
+    <opsListFname>orthog.list</opsListFname> 
+    
+    <dbFnames><elem>../../../edbs/szscl21_24_128_b1p50_t_x4p300_um0p0840_sm0p0743_n1p265_per.n162.pion.112_nnmA2M.edb</elem></dbFnames>
+    <opsXMLFiles>
+      <elem>../../ops/single.ops.xml</elem>
+    </opsXMLFiles>
+    
+    <KeyParams>
+      <irmom>
+        <row>1</row>
+        <mom>2 1 1</mom>
+      </irmom>
+      <flavor>
+        <twoI>2</twoI>
+        <threeY>0</threeY>
+        <twoI_z>2</twoI_z>
+      </flavor>
+      <source_tslice>-2</source_tslice>
+    </KeyParams>
+ </corrs>
+
+
+
+<prep>    
+   <rephase>
+     <type>real</type>
+   </rephase>
+
+   <rescale>
+     <t_ref>6</t_ref>
+   </rescale>      
+</prep>
+
+
+
+
+<fit_t0>
+   <gevp>
+           <type>auto</type>
+   <eigen_cuts>
+      <ratio_cut>1e-15</ratio_cut>  # cut C(t0) eigenvectors with eigenvalue smaller than 0.1 * largest eigenvalue
+   </eigen_cuts>
+
+   </gevp>
+   
+
+   <prin_corr_fitting>
+      <tmin>5</tmin>
+      <tmax>30</tmax>
+      <Ntmin>10</Ntmin>
+      <noise_cut>0.5</noise_cut>
+       <FitQuality>
+        <name>PAIC</name>
+      </FitQuality>
+      <nexp_max> 2 </nexp_max>
+
+      <ensem_model_avg>true</ensem_model_avg>
+
+      <max_num_avg_fits>30</max_num_avg_fits>  # only include up to 30 fits in the model avg
+      <prob_ratio>0.001</prob_ratio>
+      <chisq_cut>5.0</chisq_cut>               # exclude any fits with chisq > 5.0 
+
+
+<MinuitControl>
+  <type>MnMinimize</type>                        <!-- MnSimplex, MnMigrad, MnMinimize(default) -->
+  <strategy>1</strategy>    <!-- 0,1,2 with 1=default -->
+  <tol>0.001</tol>                               <!-- see Minuit manual for definition, default is 0.1 -->
+</MinuitControl>
+
+    </prin_corr_fitting>
+    
+    <z_fitting>
+      <tmin>5</tmin>
+      <tmax>30</tmax>
+      <Ntmin>10</Ntmin>
+      <model_avg>true</model_avg>
+
+      <FitQuality>
+        <name>PAIC</name>
+      </FitQuality>
+      <max_num_avg_fits>30</max_num_avg_fits>  # only include up to 30 fits in the model avg
+      <prob_ratio>0.001</prob_ratio>
+      <chisq_cut>5.0</chisq_cut>               # exclude any fits with chisq > 5.0
+
+<MinuitControl>
+  <type>MnMinimize</type>                        <!-- MnSimplex, MnMigrad, MnMinimize(default) -->
+  <strategy>1</strategy>    <!-- 0,1,2 with 1=default -->
+  <tol>0.001</tol>                               <!-- see Minuit manual for definition, default is 0.1 -->
+</MinuitControl>
+
+    </z_fitting> 
+
+    
+</fit_t0>
+
+
+<t0_range>
+   <t0_min> 8 </t0_min>
+   <t0_max> 13 </t0_max>  # min / max specification OR t0s option below             
+   
+   
+   <t0_ref> 10 </t0_ref> # reference t0 to do matching against -- if unspecified, code will choose one for you
+
+   <t0_order_v2>true</t0_order_v2>    # Fancier ordering/matching   
+
+</t0_range> 
+
+</twopt>

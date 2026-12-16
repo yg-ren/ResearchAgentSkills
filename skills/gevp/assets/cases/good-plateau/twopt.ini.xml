@@ -1,0 +1,23 @@
+<twopt>
+  <corrs>
+    <dbInputType>redstarClass</dbInputType><opsListFname>orthog.list</opsListFname>
+    <dbFnames><elem>../../../edbs/szscl21_24_128_b1p50_t_x4p300_um0p0840_sm0p0743_n1p265_per.n162.pion.000_A1m.edb</elem></dbFnames>
+    <opsXMLFiles><elem>../../ops/single.ops.xml</elem></opsXMLFiles>
+    <KeyParams><irmom><row>1</row><mom>0 0 0</mom></irmom><flavor><twoI>2</twoI><threeY>0</threeY><twoI_z>2</twoI_z></flavor><source_tslice>-2</source_tslice></KeyParams>
+  </corrs>
+  <prep><rephase><type>real</type></rephase><rescale><t_ref>6</t_ref></rescale></prep>
+  <fit_t0>
+    <gevp><type>eigen</type><eigen_cuts><ratio_cut>1e-15</ratio_cut><nsigma_cut>0</nsigma_cut></eigen_cuts></gevp>
+    <prin_corr_fitting>
+      <tmin>5</tmin><tmax>30</tmax><Ntmin>10</Ntmin><noise_cut>0.12</noise_cut>
+      <nexp_max>2</nexp_max>
+      <ensem_model_avg>true</ensem_model_avg><max_num_avg_fits>50</max_num_avg_fits><prob_ratio>0.001</prob_ratio><chisq_cut>5.0</chisq_cut>
+      <FitQuality><name>PAIC</name></FitQuality><MinuitControl><type>MnMinimize</type><strategy>1</strategy><tol>0.001</tol></MinuitControl>
+    </prin_corr_fitting>
+    <z_fitting>
+      <tmin>5</tmin><tmax>30</tmax><Ntmin>10</Ntmin><model_avg>true</model_avg><FitQuality><name>PAIC</name></FitQuality>
+      <max_num_avg_fits>30</max_num_avg_fits><prob_ratio>0.001</prob_ratio><chisq_cut>5.0</chisq_cut><MinuitControl><type>MnMinimize</type><strategy>1</strategy><tol>0.001</tol></MinuitControl>
+    </z_fitting>
+  </fit_t0>
+  <t0_range><t0_min>8</t0_min><t0_max>15</t0_max><t0_ref>10</t0_ref><t0_order_v2>true</t0_order_v2></t0_range>
+</twopt>

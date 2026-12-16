@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PlotControl>
+  <fit_minimum_filename>fit_best_minimum.out.xml</fit_minimum_filename>
+  <plot>plot_elastic</plot>
+  <nbins>4000</nbins>
+  <twoJ>2</twoJ>
+  <P>-1</P>
+  <Ecm_min>0.10</Ecm_min>
+  <Ecm_max>0.20</Ecm_max>
+  <npts>1000</npts>
+  <degrees_flag>1</degrees_flag>
+  <Channels>
+    <elem>
+      <hadron1>pi</hadron1>
+      <hadron2>pi</hadron2>
+      <twoS>0</twoS>
+      <ell>1</ell>
+      <twoJ>2</twoJ>
+    </elem>
+  </Channels>
+  <plot_filename>amp_pipi_out_name.Pwave.dat</plot_filename>
+</PlotControl>

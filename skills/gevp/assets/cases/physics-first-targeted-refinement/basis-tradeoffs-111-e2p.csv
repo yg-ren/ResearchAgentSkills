@@ -1,0 +1,5 @@
+basis,dimension,dropped_old_indices,condition_median_t0_12,state0_unordered_level,selected_fit,state0_mass,state0_error,chi2_per_dof,early_resolved_2exp_gate,decision
+old25,25,,3010.73632818,1,2exp_tmin6_tmax27,0.198170,0.000622287,0.570518,pass,replaced_for_noise
+drop_4,24,4,1752.11704660,0,2exp_tmin6_tmax27,0.19828,0.00060,0.68,pass,quieter_but_not_best
+drop_6,24,6,615.932368889,0,2exp_tmin10_tmax27,0.19824,0.00116,0.46,fail,reject_despite_best_conditioning
+drop_4_11,23,"4;11",1580.17765831,0,2exp_tmin6_tmax27,0.198353929,0.000573759,0.686328,pass,promote

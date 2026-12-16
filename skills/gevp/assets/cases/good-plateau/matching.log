@@ -1,0 +1,208 @@
+=======================================================================================
+===== MATCHING LEVELS ACROSS t0 =====
+
+t0_ref = 10 -- user specified
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 8 successful fit, with recon_chisq = 23.3307
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06897 -> 0.06891
+unord  1 -> ord  1 : 0.28473 -> 0.28302
+unord  2 -> ord  2 : 0.33797 -> 0.34319
+unord  3 -> ord  4 : 0.53657 -> 9.99999
+unord  4 -> ord  3 : -0.05579 -> -0.09331
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=2
+*****************************************************************
+*** t0 = 9 successful fit, with recon_chisq = 23.425
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06893 -> 0.06891
+unord  1 -> ord  1 : 0.28621 -> 0.28302
+unord  2 -> ord  2 : 0.33894 -> 0.34319
+unord  3 -> ord  4 : 0.53720 -> 9.99999
+unord  4 -> ord  3 : -0.08127 -> -0.09331
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=5
+*****************************************************************
+*** t0 = 10 successful fit, with recon_chisq = 15.4626
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06891 -> 0.06891
+unord  1 -> ord  1 : 0.28302 -> 0.28302
+unord  2 -> ord  2 : 0.34319 -> 0.34319
+unord  3 -> ord  3 : -0.09331 -> -0.09331
+unord  4 -> ord  4 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 11 successful fit, with recon_chisq = 17.1525
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06920 -> 0.06891
+unord  1 -> ord  1 : 0.28023 -> 0.28302
+unord  2 -> ord  2 : 0.33272 -> 0.34319
+unord  3 -> ord  4 : 0.33584 -> 9.99999
+unord  4 -> ord  3 : 9.99999 -> -0.09331
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 12 successful fit, with recon_chisq = 5.84803
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06917 -> 0.06891
+unord  1 -> ord  1 : 0.28713 -> 0.28302
+unord  2 -> ord  2 : 0.34627 -> 0.34319
+unord  3 -> ord  4 : 9.99999 -> 9.99999
+unord  4 -> ord  3 : -0.06491 -> -0.09331
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=3
+*****************************************************************
+*** t0 = 13 successful fit, with recon_chisq = 5.37973
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06912 -> 0.06891
+unord  1 -> ord  3 : -0.05521 -> -0.09331
+unord  2 -> ord  1 : 0.31331 -> 0.28302
+unord  3 -> ord  2 : 0.33296 -> 0.34319
+unord  4 -> ord  4 : 9.99999 -> 9.99999
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 14 successful fit, with recon_chisq = 8.62776
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  0 : 0.06910 -> 0.06891
+unord  1 -> ord  1 : 0.28132 -> 0.28302
+unord  2 -> ord  2 : 0.32587 -> 0.34319
+unord  3 -> ord  4 : 0.13359 -> 9.99999
+unord  4 -> ord  3 : 9.99999 -> -0.09331
+
+*****************************************************************
+
+
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Smallest square matrix size =5
+Selected time displacement for vectors is dt=1
+*****************************************************************
+*** t0 = 15 successful fit, with recon_chisq = 9.46136
+
+matching 5 found levels to 5 reference levels
+
+unord  0 -> ord  4 : 9.99999 -> 9.99999
+unord  1 -> ord  0 : 0.06913 -> 0.06891
+unord  2 -> ord  1 : 0.28008 -> 0.28302
+unord  3 -> ord  2 : 0.31871 -> 0.34319
+unord  4 -> ord  3 : 0.15748 -> -0.09331
+
+*****************************************************************
+
+
+===== END MATCHING LEVELS ACROSS t0 =====
+=======================================================================================
+

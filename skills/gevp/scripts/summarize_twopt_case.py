@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import re
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 
@@ -21,18 +22,10 @@ def read_text(path: Path) -> str:
         return ""
 
 
-def xml_value(text: str, tag: str) -> str:
-    match = re.search(rf"<{re.escape(tag)}>\s*([^<]+?)\s*</{re.escape(tag)}>", text)
-    return match.group(1).strip() if match else "-"
-
-
-def section_value(text: str, section: str, tag: str) -> str:
-    section_match = re.search(
-        rf"<{re.escape(section)}(?:\s[^>]*)?>(.*?)</{re.escape(section)}>",
-        text,
-        re.DOTALL,
-    )
-    return xml_value(section_match.group(1), tag) if section_match else "-"
+def xml_value(section: ET.Element | None, tag: str) -> str:
+    if section is None:
+        return "-"
+    return (section.findtext(tag) or "").strip() or "-"
 
 
 def resolve_level(prin_corrs: Path, state: int) -> tuple[Path | None, str]:
@@ -54,7 +47,16 @@ def summarize(args: argparse.Namespace) -> str:
     xml_path = basis / "twopt.ini.xml"
     if not xml_path.exists():
         xml_path = basis / "out" / "ini.xml"
-    xml = read_text(xml_path)
+    root = ET.parse(xml_path).getroot() if xml_path.is_file() else ET.Element("missing")
+    fit = root.find("fit_t0")
+    if fit is None:
+        fit = root
+    principal = fit.find("prin_corr_fitting")
+    if principal is None:
+        principal = fit
+    reference = root.find("t0_range")
+    if reference is None:
+        reference = root
 
     lines = [
         f"# TWOPT case summary: `{basis}`",
@@ -63,12 +65,12 @@ def summarize(args: argparse.Namespace) -> str:
         "",
         f"- XML: `{xml_path if xml_path.exists() else 'missing'}`",
         f"- operators: `{basis / 'orthog.list'}`",
-        f"- GEVP type: `{section_value(xml, 'gevp', 'type')}`",
-        f"- ratio cut: `{xml_value(xml, 'ratio_cut')}`",
-        f"- global fit range: `{xml_value(xml, 'tmin')}..{xml_value(xml, 'tmax')}`",
-        f"- Ntmin: `{xml_value(xml, 'Ntmin')}`",
-        f"- nexp_max: `{xml_value(xml, 'nexp_max')}`",
-        f"- t0_ref: `{xml_value(xml, 't0_ref')}`",
+        f"- GEVP type: `{xml_value(fit, 'gevp/type')}`",
+        f"- ratio cut: `{xml_value(fit, 'gevp/eigen_cuts/ratio_cut')}`",
+        f"- global fit range: `{xml_value(principal, 'tmin')}..{xml_value(principal, 'tmax')}`",
+        f"- Ntmin: `{xml_value(principal, 'Ntmin')}`",
+        f"- nexp_max: `{xml_value(principal, 'nexp_max')}`",
+        f"- t0_ref: `{xml_value(reference, 't0_ref')}`",
         "",
         f"## Level {args.state} fits",
         "",
@@ -82,6 +84,9 @@ def summarize(args: argparse.Namespace) -> str:
         match = re.fullmatch(r"t0_(-?\d+)", path.name)
         if match and path.is_dir():
             t0_dirs.append((int(match.group(1)), path))
+
+    if not t0_dirs:
+        raise ValueError(f"No out/t0_* directories in {basis}")
 
     for t0, t0_dir in sorted(t0_dirs):
         level_dir, mapping = resolve_level(t0_dir / "prin_corrs", args.state)
@@ -105,14 +110,13 @@ def summarize(args: argparse.Namespace) -> str:
                 warnings.append("fit starts after t0; left band is extrapolation")
             if not (fit_tmin <= fit_tmax):
                 warnings.append("invalid fit range")
-        if "9.99999" in log or "nan" in log.lower() or fit_name == "FAILED":
+        if "9.99999" in log or re.search(r"\bnan\b", log, re.IGNORECASE) or fit_name == "FAILED":
             warnings.append("failed/nonphysical fit marker")
         if not (level_dir / "summary.pdf").exists():
             warnings.append("summary.pdf absent")
 
-        safe_avg = avg if len(avg) <= 110 else avg[:107] + "..."
         lines.append(
-            f"| {t0} | {mapping} | `{fit_name}` | {chisq} | {safe_avg} | "
+            f"| {t0} | {mapping} | `{fit_name}` | {chisq} | {avg} | "
             f"{'; '.join(warnings) if warnings else '-'} |"
         )
 
@@ -139,14 +143,20 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("basis", type=Path, help="basis directory containing twopt.ini.xml and out/")
     parser.add_argument("--state", type=int, default=0, help="ordered state to summarize (default: 0)")
-    parser.add_argument("--output", type=Path, help="write Markdown to this path instead of stdout")
+    parser.add_argument("--output", type=Path, help="write Markdown to a new file")
     args = parser.parse_args()
-    report = summarize(args)
-    if args.output:
-        args.output.write_text(report)
-        print(f"Wrote {args.output}")
-    else:
-        print(report, end="")
+    if args.state < 0:
+        parser.error("--state must be nonnegative")
+    try:
+        report = summarize(args)
+        if args.output:
+            with args.output.open("x", encoding="utf-8") as stream:
+                stream.write(report)
+            print(f"Wrote {args.output}")
+        else:
+            print(report, end="")
+    except (ET.ParseError, ValueError, OSError) as exc:
+        parser.error(str(exc))
 
 
 if __name__ == "__main__":

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GEVP"
+  short_description: "Diagnose GEVP stability and select robust plateaus"
+  default_prompt: "Use $gevp to diagnose this variational correlator fit, select a defensible plateau, and record useful findings in fit_history."

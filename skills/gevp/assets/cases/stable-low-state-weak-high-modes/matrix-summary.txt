@@ -1,0 +1,53 @@
+TWOPT per-configuration matrix diagnostics
+xml="$HOME/dbs/pion/fits/112_nnmA2M/manual/twopt.ini.xml"
+t0=12 Lt=40 dim=7 jackknife_samples=553
+GEVP type=auto kept_modes=7
+
+Normalization:
+  sample_matrix.csv records the down-scaled Ensem matrices used internally by TWOPT.
+  gevp_samples.csv eigenvalue is rescaled-up exactly as pc.jack; its internal value is also retained.
+  configuration pseudo-values are reconstructed only after rescaling matrix samples up.
+
+Interpretation warning:
+  sample k is the delete-configuration-k jackknife estimate. A bad sample k does not by itself
+  mean configuration k is bad; it may mean configuration k was stabilizing the full estimate.
+  Use configuration_pseudo rows to identify raw-configuration candidates, then require raw Cij
+  and leave-one-out consistency before excluding anything.
+
+Preprocessing log:
+=======================================================================================
+===== PREPPPING CORR MATRIX =====
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~ REPHASING ~
+!!warning:: rephase:: correlators assumed to be real, no rephasing performed
+*** checking real/imag after rephase:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~ WEIGHTING, SHIFTING, CORRECTING ~
+no weighting shifting performed
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~ RESCALING ~
+rescaling on t_ref=6
+
+op0 -> 2.31994
+op1 -> 1.24296
+op2 -> 1.01633
+op3 -> 0.924284
+op4 -> 0.598731
+op5 -> 2.06961
+op6 -> 2.21003
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~ SYMMETRIZING ~
+done, no symmetrize discrepancies at more than 5 sigma
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+===== END PREPPPING CORR MATRIX =====
+=======================================================================================
+
+

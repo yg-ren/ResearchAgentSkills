@@ -1,17 +1,40 @@
 ---
 name: cluster-operation
-description: Review an existing Slurm scientific job using accounting records, application logs and an expected-output manifest. Use for step failures, partial outputs and record-level data checks.
+description: Operate a Jefferson Lab LQCD cluster through SSH or an authenticated VS Code terminal; locate run scripts, inputs, logs and outputs; diagnose Slurm and Redstar failures; and prepare scoped job or build changes. Use for JLab 24s/21g operations, not standalone GEVP fitting or general local development.
 ---
 
-# Checking a scientific batch job
+# JLab cluster operation
 
-Start with the logical units of work, such as configurations, source times, or momentum channels. Prepare a manifest of expected records for each unit. Obtain the job accounting table and application logs for the run being reviewed.
+Use these examples with a site and account you are authorized to operate. Substitute your SSH alias for `CLUSTER_ALIAS` and configure paths as described in [the directory map](references/layout.md). The incident reports use anonymized job labels.
 
-1. Inspect the parent allocation, the batch wrapper and each application step. Record states and exit codes separately. The parent can say `COMPLETED` while a launched application step failed. The parent’s derived exit code can help identify this case. [Slurm job exit codes](https://slurm.schedmd.com/job_exit_code.html)
-2. Map each application step to its scientific input using an explicit configuration ID from its log or manifest. Concurrent work can start in a different order from the submitted input list.
-3. Check whether each expected record exists and can be read through the native file or database reader. Compare physical keys, such as source time and momentum, with the requested inputs. A nonempty file alone establishes neither its key coverage nor its readability.
-4. Trace partial output back to the earliest failing application step. Record the first diagnostic, the affected scientific unit, the valid units, and any remaining unknowns. Inspect memory on the relevant application step. Per-task peak `MaxRSS` values describe a different quantity from aggregate simultaneous node usage. [Slurm accounting fields](https://slurm.schedmd.com/sacct.html)
-5. Classify each unit as complete, failed, or missing evidence. If a retry is requested, identify the affected units and preserve validated results from the first attempt.
+This skill records a live inspection on **2026-10-19**; recheck changing settings before acting.
+
+## Establish where you are
+
+The local WSL machine and the cluster both have `$HOME` and similar run trees. They are different filesystems. Run `hostname -f`, `pwd -P`, and inspect the active shell before interpreting paths. Local WSL has neither Slurm nor the RAM required to benchmark production jobs. A local script can be older than the cluster copy.
+
+Read [access.md](references/access.md) when connecting or using the user's Windows VS Code terminal. Direct SSH failing does not mean the authenticated VS Code session is unavailable. Tested desktop helpers are included. Rediscover window handles and inspect terminal focus; never reuse old handles/coordinates blindly.
+
+Read [layout.md](references/layout.md) for ensemble names, aliases, input databases, scratch, logs, result paths and installed tools. Derive the current ensemble/channel from the actual run and its generated XML rather than assuming the L48 example always applies.
+
+## Route the work
+
+- Queue, accounting, usage, time limits, selective hold/cancel/retry: [slurm.md](references/slurm.md).
+- Submission scripts, bundles, source/sink operator lists, scratch behavior, installation: [redstar.md](references/redstar.md).
+- Missing/corrupt databases, physical source/sink times, native record reads: [databases.md](references/databases.md), with the two Python checkers in `scripts/`.
+- Prior evidence relevant to memory sizing or repeat input failures: [observed-incidents.md](references/observed-incidents.md). These are dated observations, not permanent guarantees or current job state.
+
+## Working conventions
+
+The user prefers doing the authorized work and concise updates. Give cluster commands as **one physical line**; the interactive cluster shell is commonly tcsh. For Bash syntax, use `bash -c '...'` or a Bash script. Shell continuations pasted as separate lines have caused trouble.
+
+Use the current task's authorization. Read-only inspection and new diagnostic artifacts can proceed for a diagnostic request. A skill invocation is not blanket authorization to submit thousands of jobs, cancel unrelated jobs, replace shared input databases, or message another person. When the user already authorized a concrete operation, do not ask again. Preserve explicitly protected test jobs and use an exact reviewed selection for bulk changes.
+
+Prefer bounded checks that answer the question: job accounting plus the relevant application log, then the named input file and time. Avoid a full shared-cache payload scan when a targeted check suffices. Never run production contractions on the login node as a diagnostic.
+
+Do not infer success from the parent job alone, `.batch` memory, equal file sizes, or an existing `.sdb`. Verify the failed/completed steps and the relevant output keys. Do not infer OOM solely from exit code 1 or a large MaxRSS.
+
+Report what is verified, what is inferred, which files/jobs were changed, and what remains unknown. Preserve successful calculation results; distinguish retrying a missing configuration from resubmitting its entire bundle. Update dated references when new evidence supersedes them; keep secrets, credentials, and unrelated desktop contents out of the skill.
 
 ### A successful wrapper with a failed application step
 

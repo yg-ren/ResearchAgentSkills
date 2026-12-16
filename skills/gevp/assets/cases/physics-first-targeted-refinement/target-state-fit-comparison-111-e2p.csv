@@ -1,0 +1,9 @@
+basis,state,unordered_level,selected_fit,mass,error,chi2_per_dof,joint_window_result
+old25,0,unord1,2exp_tmin6_tmax27,0.198170,0.000622287,0.570518,early_resolved_model_relaxation
+old25,1,unord2,2exp_tmin7_tmax27,0.233552,0.000418199,0.464873,early_resolved_model_relaxation
+drop_4,0,unord0,2exp_tmin6_tmax27,0.19828,0.00060,0.68,early_resolved_model_relaxation
+drop_4,1,unord2,2exp_tmin7_tmax27,0.23370,0.00048,0.40,early_resolved_model_relaxation
+drop_6,0,unord0,2exp_tmin10_tmax27,0.19824,0.00116,0.46,delayed_and_less_precise
+drop_6,1,unord1,2exp_tmin10_tmax27,0.23217,0.00093,0.17,delayed_and_less_precise
+drop_4_11,0,unord0,2exp_tmin6_tmax27,0.198354,0.000573759,0.686328,early_resolved_model_relaxation
+drop_4_11,1,unord2,2exp_tmin7_tmax27,0.233625,0.000467210,0.469693,early_resolved_model_relaxation

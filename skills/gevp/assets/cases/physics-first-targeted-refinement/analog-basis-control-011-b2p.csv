@@ -1,0 +1,3 @@
+source_basis,t0,state,mapping,selected_fit,mass,chi2_per_dof,interpretation
+same_momentum_A1_analog13,10,0,ord0_to_unord0,2exp_tmin7_tmax28,0.185052,0.64,early_state0_candidate
+same_momentum_A1_analog13,10,1,ord1_to_unord1,2exp_tmin12_tmax28,0.250538,0.59,late_state1_guardrail_requires_independent_review

@@ -1,0 +1,103 @@
+012_nm0A2M ground-state operator weights, 2026-10-03
+
+Selection: full18 operators, ord0, t0=11, tZ=16, Lt_fit=31.
+Native source: manual/weights/ord0_t011_tZ16.
+Export: weights.pion.012.xml, pion_proj0_p210_H0C4nm0A2, momentum2 1 0,
+ProjectedOpWeights version3. This replaces the initial (9,12) weight export.
+The accepted spectrum remains t0=9. No basis or principal fit was changed.
+
+Search
+Compared48 native pairs at t0=6..11, each with eight tZ choices spanning
+t0-3..t0+5 and excluding the exact tZ=t0 degeneracy. Added40 candidates with
+get_weights 1 6 8 31 and get_weights 1 10 11 31. The existing eight at9 are
+unchanged. Both runs exited0 without console warnings; peakRSS76640KiB.
+Ran serially with OMP8, BLAS1, MKL1. Native model averaging remained enabled.
+No new fitting or plotting implementation was written; used existing TWOPT
+and $GEVP_TOOLS/weights tools. Existing gnuplot definitions received only
+standard axes, three-row legend and irrep/basis-label presentation changes.
+
+Physics and basis checks
+Target is the moving pion ground state at |d|^2=5. No anisotropy is assumed.
+All18 available operators remain, including the seven substantial H0 ground
+directions and the protected original anchors0,6,16,17. Existing diagnostics
+flag late noisy operators5,15,4,12,14; this does not justify a new trim when
+the full-basis weights have useful orthogonality. Prior17- and7-operator
+comparisons did not improve the ground plateau enough to replace full18.
+Existing ground principal samples are all positive over5..31 at every
+fitted reference6..12; rank18 and the ground label unord0->ord0 are retained.
+At11 ground Z cosine to9 is0.999998542 and guardrail cosine0.993798380.
+At12 the guardrail cosine drops to0.475; it was excluded from production
+weight candidates. Higher states are diagnostics, not accepted pion levels.
+Detailed earlier matrix/fit/basis evidence remains in fit_history/history.txt.
+
+Why (11,16)
+All18 curves are shown over t5..31, y=-0.5..1.2, with no error filtering.
+Many references already have quiet middle-time cross-projections. Selection
+therefore considers their late central excursions and errors, the ground
+diagonal and the onset/persistence of deterioration, not a tiny diagonal
+offset alone. Among reviewed candidates,11/16 has a particularly quiet
+combined pattern. 11/15 is a close control, but ord16 reaches0.887 +/-0.413
+at30;11/14 has larger late excursions. The early-reference7/12 control is
+also useful but has larger late errors/central excursions and more diagonal
+relaxation. 8,9,10 retain stronger late high-mode excursions in their native
+plots. tZ=16 is the upper native scan edge at11; no global optimum is claimed.
+
+Descriptive comparison (time points/curves are correlated):
+                                      previous(9,12)       selected(11,16)
+Diagonal mean10..20                       1.00904             1.00811
+Diagonal mean15..25                       1.00458             1.00435
+Cross centers inside +/-0.2,10..20         187/187             187/187
+Full cross error bars inside +/-0.2       187/187             187/187
+Cross centers inside +/-0.6,20..30         183/187             187/187
+Full cross error bars inside +/-0.6       177/187             186/187
+Maximum cross error20..30                  0.8405              0.3384
+First time two cross errors exceed0.2         26                  29
+Mean diagonal25..30 minus12..17           -0.00876            -0.00662
+
+The late bar exception is ord11 at30:0.2741 +/-0.3384, upper end0.6125.
+At31 ord11 is0.0150 +/-0.4680 and ord16 is0.3296 +/-0.3619. Late errors
+remain and were checked outside both display bounds. No large hidden
+late blow-up comparable to the former 011 provisional choice was found.
+Comparisons across reference times use the native higher-state matching and
+normalization at each reference; they are not same-physical-state precision
+ratios. The stable ground identity is checked separately.
+
+Diagonal shape limitation
+Early relaxation remains: R(10)=1.01630 and R(12)=1.00966. Mean15..25 is
+1.00435, with mean marginal diagnostic error0.00565 (not an error on that
+mean). R(20)=1.00328 and R(30)=0.99586. The approximately0.66% decrease
+between the12..17 and25..30 averages is still a residual trend. The weights
+are near-normalized with good cross-projections, not proof of an exactly
+flat early-time single-exponential plateau. The native early fit models
+resolved exponential relaxation; no custom constant refit was substituted.
+
+Native normalization and energies
+C=0.987416 +/-0.00339308, selected const_plus_exp_tmin6_tmax29;
+chi2/dof18.41/20=0.9205, dC=0.0088768 +/-0.0013181,
+dm=0.343335 +/-0.0227032. Native C model average0.987228 +/-0.00359239.
+Thirty retained normalization candidates are const_plus_exp; constant models
+were attempted but do not appear in the retained30. Maximum weight0.23837.
+The exporter uses the selected C; the native model average remains recorded.
+Internal principal energy in the weight vector file is0.0889052, selected
+2exp_tmin6_tmax29 at11, error0.000341431, chi2/dof0.8275.
+At11 the energy model average is0.0891066 +/-0.000366834(total), ensemble
+error0.000279409. Fifty retained principal candidates are2exp, maximum
+weight0.143738, effective count14.629. Averaged A0.00816094 +/-0.00327890
+and gap0.304392 +/-0.0603365 remain identified. These are distinct from the
+unchanged production spectrum at9:0.0890294 +/-0.000359570(total).
+The two averages differ by0.0000772; no dispersion input was replaced.
+
+Validation and retention
+All18 real XML coefficients match native weights.dat exactly; imaginary
+components are zero. Shared/as-run operator definitions match exactly.
+Canonical momentum210 matches the fitted matrix; dictionary class012 is
+recorded separately. These are fixed ensemble-mean weights, not per-jackknife
+weight ensembles. Diagonal scales1/C; cross scales1/sqrt(C); the toolkit's
+quadrature error combination is a marginal diagnostic, not full covariance.
+Original principal inputs, saved vectors, old native weight outputs and
+cross-t0 overlay were hashed before/after and remain unchanged.
+Previous manual/collection files are retained in previous_selection.tar.gz.
+Full48-page comparison: manual/weights/normalization_t0_6-11_scan.pdf.
+Selected page: manual/weights/selected_projection.pdf and .png.
+No protected all/, diagnostics/ or diagnostic/ content was changed; no
+workspace cleanup or additional storage consolidation was needed this turn.
